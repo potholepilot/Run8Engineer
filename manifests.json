@@ -1,0 +1,58 @@
+{
+    "B758": [
+        {
+            "cars": [
+                {
+                    "freight": "boxcar",
+                    "load_status": "Empty",
+                    "qty": 10
+                },
+                {
+                    "freight": "centerbeam",
+                    "load_status": "Loaded",
+                    "qty": 8
+                }
+            ],
+            "name": "Marjam Supply Company",
+            "tag": "MSC"
+        },
+        {
+            "cars": [
+                {
+                    "freight": "centerbeam",
+                    "load_status": "Loaded",
+                    "qty": 3
+                },
+                {
+                    "freight": "GonCoil",
+                    "load_status": "Loaded",
+                    "qty": 4
+                }
+            ],
+            "name": "Schenectady Steel",
+            "tag": "SSC"
+        },
+        {
+            "cars": [
+                {
+                    "freight": "Tank",
+                    "load_status": "Loaded",
+                    "qty": 8
+                }
+            ],
+            "name": "Suburban Propane",
+            "tag": "SPP"
+        },
+        {
+            "cars": [
+                {
+                    "freight": "CovHopper",
+                    "load_status": "Loaded",
+                    "qty": 5
+                }
+            ],
+            "name": "Upstate Construction",
+            "tag": "UCC"
+        }
+    ]
+}
